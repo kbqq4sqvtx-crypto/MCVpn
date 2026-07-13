@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mcvpn-service
+    env: docker
+    plan: free
+    dockerCommand: "sh -c 'docker run -d -p 80:80 ghcr.io/mhsanaei/3x-ui:latest'"
